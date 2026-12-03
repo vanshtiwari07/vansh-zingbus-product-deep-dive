@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zingbus — Journey Confidence | Independent product teardown</title>
+<meta name="description" content="An independent product teardown and proposed experience improvement for intercity travel. Not affiliated with zingbus.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav"><a href="#top" class="brand">Journey Confidence</a>
+<nav aria-label="Sections"><a href="#journey">Journey</a><a href="#problem">Problem</a><a href="#screens">Screens</a><a href="#prd">PRD</a><a href="#metrics">Metrics</a><a href="#experiment">Experiment</a><a href="#contact">Contact</a></nav></header>
+
+<main id="top">
+<section class="hero">
+<p class="eyebrow">Independent product teardown</p>
+<h1>Zingbus — <span class="grad">Journey Confidence</span></h1>
+<p class="lead">An independent product teardown exploring how existing travel signals could become a more proactive passenger experience.</p>
+<div class="btns"><a class="btn primary" href="#journey">View product case study</a><a class="btn" href="#prd">View PRD</a><a class="btn" href="https://github.com/vanshtiwari07/vansh-zingbus-product-deep-dive" rel="noopener">View GitHub</a></div>
+<p class="disc">Independent analysis. Not affiliated with or endorsed by zingbus.</p>
+<div class="route" aria-hidden="true"><span class="dot"></span><span class="line"></span><span class="bus"></span><span class="line dim"></span><span class="dot dim"></span></div>
+</section>
+
+<section id="why"><h2><b>01</b> Why Zingbus</h2>
+<p>Zingbus positions itself as a tech-led intercity bus operator and already offers live tracking, boarding points, lounges, a help center and safety features. That makes it a sharp case: the interesting question is not “what is missing?” but “how well do existing signals connect at the moment of highest anxiety — boarding and disruption?”</p></section>
+
+<section id="studied"><h2><b>02</b> What I Studied</h2>
+<p>Every claim carries a label so evidence never quietly becomes fact.</p>
+<div class="tags"><span class="tag v">VERIFIED — public page or documented source</span><span class="tag s">PUBLIC CUSTOMER SIGNAL — review/forum, not yet clustered here</span><span class="tag o">PRODUCT OBSERVATION — my reading</span><span class="tag h">HYPOTHESIS — to be validated</span></div>
+<ul class="facts">
+<li><span class="tag v">VERIFIED</span> The live-tracking page says passengers can track a bus using a booking ID, email or phone number, and that a tracking link is sent by email or SMS.</li>
+<li><span class="tag v">VERIFIED</span> The App Store listing describes live tracking with notifications, female-oriented seats and verified crew.</li>
+<li><span class="tag v">VERIFIED</span> A zingbus blog post describes a WhatsApp message with a tracking link, and a 50% refund for delays beyond 45 minutes as a zingprime feature (company content; terms may change).</li>
+<li><span class="tag v">VERIFIED</span> Zingbus lists lounges at select hubs and door-to-door cab service in select cities.</li>
+<li><span class="tag s">TODO</span> Play Store reviews and Reddit threads still need to be collected and clustered by theme. See README, “What I Cannot Know”.</li>
+</ul></section>
+
+<section id="journey"><h2><b>03</b> Customer Journey</h2>
+<p>Tap a stage. Boarding and disruption is the deepest part of the map.</p>
+<div class="stages" role="tablist" aria-label="Journey stages"></div>
+<div class="stagecard" id="stagecard" aria-live="polite"></div></section>
+
+<section id="signals"><h2><b>04</b> Signals From Users</h2>
+<p>Themes I am testing against public reviews (hypotheses until clustered with real quotes):</p>
+<div class="grid3">
+<article class="card"><span class="tag h">HYPOTHESIS</span><h3>Where do I board?</h3><p>Boarding points can be hard to identify on arrival, especially at roadside stops.</p></article>
+<article class="card"><span class="tag h">HYPOTHESIS</span><h3>Is it late, and what now?</h3><p>Delay status may sit in tracking while the next action sits in messages or support.</p></article>
+<article class="card"><span class="tag h">HYPOTHESIS</span><h3>I had to call</h3><p>Boarding anxiety may convert into support contacts that status clarity could avoid.</p></article></div></section>
+
+<section id="problem"><h2><b>05</b> The Problem</h2>
+<dl class="ps">
+<dt>User</dt><dd>A passenger with a confirmed intercity ticket, often boarding at an unfamiliar point, sometimes at night.</dd>
+<dt>Context</dt><dd>The hours before departure and any disruption around boarding.</dd>
+<dt>Pain</dt><dd>Pieces of information exist across tracking, booking details, messages and support, but the passenger must assemble “where, when, what next” themselves.</dd>
+<dt>Business impact</dt><dd>Possible support load, missed boardings and weaker repeat intent. All unquantified externally.</dd>
+<dt>Opportunity</dt><dd>Connect existing signals into one proactive, state-aware view.</dd></dl></section>
+
+<section id="opportunity"><h2><b>06</b> Product Opportunity</h2>
+<p>Zingbus already has the ingredients. The gap I propose to test is orchestration: proactive timing, a clear single next action, and escalation that carries context.</p>
+<p class="note">Competitor context: redBus publicly describes connecting boarding information and tracking in its booking flow. IntrCity advertises on-time performance. Differentiation likely sits in disruption communication and boarding confidence, not in having tracking at all (<span class="tag o">PRODUCT OBSERVATION</span>).</p></section>
+
+<section id="layer"><h2><b>07</b> Journey Confidence</h2>
+<div class="grid4"><div class="card"><h3>WHERE</h3><p>Boarding point with landmark cue and navigation.</p></div><div class="card"><h3>WHEN</h3><p>Suggested leave-by time from current location.</p></div><div class="card"><h3>WHAT NEXT</h3><p>One primary action for the current state.</p></div><div class="card"><h3>WHAT IF</h3><p>Plain-language delay or change, with options and support.</p></div></div>
+<p class="note">Proposed, not a claim about current zingbus functionality.</p></section>
+
+<section id="flow"><h2><b>08</b> User Flow</h2>
+<ol class="flow"><li>Booked</li><li>T-24h readiness</li><li>T-3h leave-by</li><li>Boarding countdown</li><li>On time → board</li><li>Delayed → revised ETA + actions</li><li>Journey progress</li><li>Arrival</li></ol></section>
+
+<section id="screens"><h2><b>09</b> Product Screens</h2>
+<p class="concept">Proposed concept — not screenshots of the zingbus app.</p>
+<div class="screenwrap"><div class="tabs" role="tablist" aria-label="Concept screens"></div>
+<div class="phone"><div class="notch"></div><div id="screen" aria-live="polite"></div></div></div></section>
+
+<section id="prd"><h2><b>10</b> PRD</h2>
+<p>Full 21-part PRD is in the <a href="https://github.com/vanshtiwari07/vansh-zingbus-product-deep-dive#prd">README</a>. Summary:</p>
+<div class="grid3">
+<article class="card"><h3>Goal</h3><p>Reduce boarding uncertainty and avoidable boarding-related support contacts.</p></article>
+<article class="card"><h3>Non-goals</h3><p>New tracking hardware, pricing changes, rebuilding support.</p></article>
+<article class="card"><h3>Edge cases</h3><p>GPS gaps, last-minute bus swap, notifications off, location denied, multi-passenger bookings.</p></article></div></section>
+
+<section id="metrics"><h2><b>11</b> Metrics</h2>
+<p>No baselines are known externally. Tap a node.</p>
+<div class="tree" id="tree"></div><div class="stagecard" id="metricnote">Select a metric.</div></section>
+
+<section id="experiment"><h2><b>12</b> Experiment</h2>
+<p><span class="tag o">ILLUSTRATIVE DESIGN</span> Never run.</p>
+<div class="grid3">
+<article class="card"><h3>Hypothesis</h3><p>A proactive boarding layer lowers boarding-related contacts per trip versus current experience.</p></article>
+<article class="card"><h3>Primary / guardrails</h3><p>Boarding contacts per 1,000 trips. Guardrails: notification opt-out, no-show, CSAT, cancellations.</p></article>
+<article class="card"><h3>Decision</h3><p><b>Ship</b> if primary improves and guardrails hold. <b>Iterate</b> if mixed. <b>Reject</b> if guardrails degrade.</p></article></div></section>
+
+<section id="priority"><h2><b>13</b> Prioritization</h2>
+<p>RICE with illustrative inputs (Reach 1–10, Impact 0.5–3, Confidence %, Effort person-weeks).</p>
+<div class="tablewrap"><table id="rice"><thead><tr><th>Feature</th><th>R</th><th>I</th><th>C</th><th>E</th><th>Score</th><th>Decision</th></tr></thead><tbody></tbody></table></div></section>
+
+<section id="ai"><h2><b>14</b> AI Opportunities</h2>
+<div class="grid3">
+<article class="card"><h3>Delay explanations</h3><p><b>AI role:</b> turn structured status into plain language. <b>Do not trust:</b> cause or ETA invention. <b>Fallback:</b> templated message.</p></article>
+<article class="card"><h3>Support triage</h3><p><b>AI role:</b> classify and summarise intent. <b>Do not trust:</b> refund decisions. <b>Fallback:</b> human agent.</p></article>
+<article class="card"><h3>Ops anomaly detection</h3><p><b>AI role:</b> flag unusual dwell or slowdown. <b>Risk:</b> false alerts. <b>Fallback:</b> ops review.</p></article></div></section>
+
+<section id="rollout"><h2><b>15</b> Rollout Plan</h2>
+<ol class="flow"><li>Instrument events</li><li>Baseline on select routes</li><li>MVP A/B</li><li>Review guardrails</li><li>Expand routes</li></ol></section>
+
+<section id="learned"><h2><b>16</b> What I Learned</h2>
+<p>Why this reflects how I would operate: I investigated independently, labelled evidence against assumptions, defined the problem before the solution, scoped an MVP, specified metrics and edge cases, designed a guarded experiment, and wrote down what I cannot know externally.</p></section>
+
+<section id="about"><h2><b>17</b> About Me</h2>
+<p>I’m Vansh Tiwari, building a product management portfolio through independent product work.</p></section>
+
+<section id="contact"><h2><b>18</b> Contact</h2>
+<div class="btns"><a class="btn" href="mailto:vanshtiwari976@gmail.com">Email</a><a class="btn" href="https://www.linkedin.com/in/vansh-tiwari-91879b314" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/vanshtiwari07" rel="noopener">GitHub</a></div></section>
+</main>
+
+<footer><p>Independent analysis. Not affiliated with or endorsed by zingbus.</p>
+<p>Part of Vansh Tiwari’s <a href="https://vanshtiwari07.github.io/vansh-product-portfolio/" rel="noopener">Product Management Portfolio</a></p></footer>
+<script src="script.js"></script>
+</body>
+</html>
